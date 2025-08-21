@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Frontend Project</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h2>My Portfolio</h2>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">To-Do</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="grid-container">
+    <section class="form-section">
+      <h3>Contact Form</h3>
+      <form id="contactForm">
+        <label>Name</label>
+        <input type="text" id="name" required />
+        <label>Email</label>
+        <input type="email" id="email" required />
+        <label>Message</label>
+        <textarea id="message" required></textarea>
+        <button type="submit">Submit</button>
+        <p id="formMsg"></p>
+      </form>
+    </section>
+
+    <section class="todo-section">
+      <h3>To-Do List</h3>
+      <input type="text" id="taskInput" placeholder="Enter new task" />
+      <button onclick="addTask()">Add Task</button>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
